@@ -48,7 +48,9 @@ To connect to an Analysis Services instance you just need to enter the instance 
 
 ![](connect-server.png)
 
-## <a name="azureas" />Connecting to Azure Analysis Services
+<span id="azureas"></span>
+
+## Connecting to Azure Analysis Services
 
 To connect to Azure Analysis Services you enter the name of your instance in the server option in the connection dialog. This typically is a string starting with `asazure://`
 

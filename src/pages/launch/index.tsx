@@ -1,23 +1,10 @@
-import React from 'react';
-import clsx from 'clsx';
-import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import Layout from '@theme/Layout';
-import styles from './index.module.css';
-import {Helmet} from 'react-helmet';
+import React, {useEffect} from 'react';
 
-export default function Home(): JSX.Element {
-    const {siteConfig} = useDocusaurusContext();
-return (  
-<div>
-    <Helmet>
-            <script>
-                console.log('Hello from launch');
-                var url= "daxstudio://";
-                window.location = url + window.location.search;
-                window.location = "/";
-            </script>
-    </Helmet>
-</div>
-);
+export default function Home(): React.JSX.Element {
+    useEffect(() => {
+        window.location.assign('daxstudio://' + window.location.search);
+        window.location.assign('/');
+    }, []);
+
+    return <div />;
 }

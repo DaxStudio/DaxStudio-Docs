@@ -2,7 +2,7 @@ import React from 'react';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import {Installer, Portable} from '@site/src/components/Downloads';
 import Layout from '@theme/Layout';
-import {marked} from 'marked';
+import renderReleaseNotes from '@site/src/utils/renderReleaseNotes';
 import moment from 'moment';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons';
@@ -15,11 +15,6 @@ function niceBytes(x) {
     n = n / 1024;
   }
   return (n.toFixed(n < 10 && l > 0 ? 1 : 0) + ' ' + units[l]);
-}
-
-function fixGithubIssueLinks(oldHTML: string): string {
-  const regex = /(?:#)(\d{1,4})(?=\s+)/gi;
-  return oldHTML.replace(regex, "<a href=\"https://github.com/daxstudio/daxstudio/issues/$1\">#$1</a>");
 }
 
 interface GithubAsset {
@@ -89,7 +84,7 @@ export default function PreviewDownloadsComponent() {
           <div className='col col--4'></div>
         </div>
         {latestPreview.body && (
-          <div style={{marginTop: '1rem'}} dangerouslySetInnerHTML={{__html: fixGithubIssueLinks(marked.parse(latestPreview.body) as string)}} />
+          <div style={{marginTop: '1rem'}} dangerouslySetInnerHTML={{__html: renderReleaseNotes(latestPreview.body)}} />
         )}
       </div>
       <div className='container'>

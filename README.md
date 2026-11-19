@@ -10,6 +10,12 @@ This website is built using [Docusaurus 2](https://docusaurus.io/), a modern sta
 npm ci
 ```
 
+The `serialize-javascript` override pins a patched version for Docusaurus's
+transitive build dependencies (Dependabot alerts #89, #121, and #214). Keep it
+until those dependencies require a patched version themselves. When changing
+the override, regenerate `package-lock.json` and run `npm ci`, `npm audit`,
+`npm run typecheck`, and `npm run build`.
+
 ### Local Development
 
 ```
@@ -25,6 +31,22 @@ npm run build
 ```
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
+
+Release notes use a shared Markdown renderer that links GitHub issue references
+(including legacy `<Issue id="..."/>` tags) and displays other raw HTML as literal
+text. Run its regression tests with Node 24 or newer:
+
+```
+node --test tests/renderReleaseNotes.test.mjs
+```
+
+The `/launch/` page invokes `daxstudio://` with the original query string after
+client rendering, then navigates to the homepage. Test the navigation sequence
+without opening the desktop application:
+
+```
+node --test tests/launch-page.test.mjs
+```
 
 ### Deployment
 

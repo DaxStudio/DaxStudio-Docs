@@ -1,6 +1,6 @@
 import React from 'react';
 import {usePluginData} from '@docusaurus/useGlobalData';
-import {marked} from 'marked';
+import renderReleaseNotes from '@site/src/utils/renderReleaseNotes';
 
 
 function Release({tag_name, body}) {
@@ -8,7 +8,7 @@ function Release({tag_name, body}) {
     <div >
       <div className="">
         <h1>{tag_name}</h1>
-        <div dangerouslySetInnerHTML={{__html:marked.parse(body)}}></div>
+        <div dangerouslySetInnerHTML={{__html: renderReleaseNotes(body)}}></div>
       </div>
     </div>
   );

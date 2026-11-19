@@ -6,7 +6,6 @@ import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import {Installer,Portable} from '@site/src/components/Downloads';
 import styles from './index.module.css';
-import {Helmet} from 'react-helmet';
 
 
 function HomepageHeader() {
