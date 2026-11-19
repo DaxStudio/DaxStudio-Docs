@@ -53,6 +53,13 @@ without opening the desktop application:
 node --test tests/launch-page.test.mjs
 ```
 
+Font Awesome's React wrapper uses version 3 with the existing version 6 icons.
+Check the download and external-link SVGs with:
+
+```
+node --test tests/fontawesome.test.mjs
+```
+
 ### Deployment
 
 This site is automatically deployed using github actions when a commit to the `main` branch is done.
