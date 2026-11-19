@@ -1,7 +1,8 @@
 {
-  // This file is not used in compilation. It is here just for a nice editor experience.
+  // Docusaurus handles transpilation; tsc uses this configuration for type checking.
   "extends": "@tsconfig/docusaurus/tsconfig.json",
   "compilerOptions": {
-    "baseUrl": "."
+    "baseUrl": ".",
+    "target": "ES2015"
   }
 }

@@ -24,6 +24,11 @@ npm run start
 
 This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
 
+Run `npm run typecheck` to check TypeScript independently of the Docusaurus
+build. JSX element types use `React.JSX.Element` for React 19 compatibility.
+The type-check configuration targets ES2015 to support iteration over `Map`;
+Docusaurus controls browser transpilation.
+
 ### Build
 
 ```

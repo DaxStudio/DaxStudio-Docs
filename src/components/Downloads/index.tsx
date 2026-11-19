@@ -130,7 +130,7 @@ return (
 );
 }
 
-export default function Downloads(): JSX.Element {
+export default function Downloads(): React.JSX.Element {
    return (
      <section className={styles.features}>
        <div className="container">   
@@ -139,4 +139,3 @@ export default function Downloads(): JSX.Element {
      </section>
    );
 }
-
