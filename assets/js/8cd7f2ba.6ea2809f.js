@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdaxstudio_docusaurus=self.webpackChunkdaxstudio_docusaurus||[]).push([["153"],{80580(s,u,a){a.r(u),a.d(u,{default:()=>i});var o=a(74848),d=a(96540);function i(){return(0,d.useEffect)(()=>{window.location.assign("daxstudio://"+window.location.search),window.location.assign("/")},[]),(0,o.jsx)("div",{})}}}]);
