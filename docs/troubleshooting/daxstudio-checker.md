@@ -2,10 +2,10 @@
 title: DAX Studio Checker
 ---
 
-:::info[The output from DaxStudio.Checker is mainly useful in situations where DAX Studio is failing to start (which appear to be getting increasingly rare). The dev team will generally request the output from DaxStudio.Checker if they feel it is required._]
+:::info[The output from DAX Studio Checker is mainly useful when DAX Studio fails to start. The development team will generally request the output from DAX Studio Checker if they consider it necessary.]
 :::
 
-In the folder where DAX Studio is installed (usually ```c:\program files\DaxStudio```) you will find a program called ```DaxStudio.Checker.exe```. 
+In the folder where DAX Studio is installed (usually `C:\Program Files\DAX Studio`), you will find a program called `DaxStudio.Checker.exe`.
 
 ![](daxstudio-checker-location.png)
 

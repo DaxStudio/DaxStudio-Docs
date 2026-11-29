@@ -102,7 +102,7 @@ These settings control which connection types DAX Studio will automatically chec
 
 | **Setting** | **Description** | **Default** |
 | --- | --- | --- |
-| Local Connections | For any connections to localhost (eg. Power Pivot, Power BI Desktop, SSDT)| true |
+| Local Connections | For any connections to localhost (e.g. Power Pivot, Power BI Desktop, SSDT)| true |
 | Network Connections | For any connections to SSAS | true |
 | Cloud Connections | For any connections to data sources that start with asazure:// or powerbi:// | false |
 

@@ -13,7 +13,7 @@ The following are the operating system requirements for running DAX Studio.
 - Windows Server 2012 R2 or later
 
 :::info
-The primary requirement for the operating system is that it supports the .Net Framework 4.7.2 or later
+The primary requirement for the operating system is that it supports the .NET Framework 4.7.2 or later
 :::
 
 ## Excel Versions (for Excel Add-in)
@@ -28,7 +28,7 @@ The primary requirement for the operating system is that it supports the .Net Fr
 
 DAX Studio works on all combinations of 32 and 64 bit configurations in both operating system and Excel.
 
-eg.
+e.g.
 
 - 32-bit Windows & 32-bit Excel
 - 64-bit Windows & 64-bit Excel

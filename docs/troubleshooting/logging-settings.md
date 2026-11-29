@@ -3,10 +3,10 @@ title: Logging Settings
 ---
 
 ## Enabling Diagnostic Logging - Standalone
-As of v2.7.0 you can enable diagnostic logging in DAX Studio by holding down the left SHIFT key while starting the application. If you are having issues with the Excel addin you need to hold down the SHIFT key while Excel is starting up. 
+As of v2.7.0 you can enable diagnostic logging in DAX Studio by holding down the left SHIFT key while starting the application. If you are having issues with the Excel add-in you need to hold down the SHIFT key while Excel is starting up.
 
-## Enabling Diagnostic Logging - Excel Addin
-The Excel addin can create its own separate log file. If you are having issues with the Excel addin you need to hold down the SHIFT key while Excel is starting up. So if you have any Excel windows open you need to close all of those then hold the SHIFT key down while Excel starts up until you see the main Excel window open. If you watch the Excel splash screen carefully you should see a message as it loads the DAX Studio addin - it is at this point that the addin checks to see if the SHIFT key is being held down.  
+## Enabling Diagnostic Logging - Excel add-in
+The Excel add-in can create its own separate log file. If you are having issues with the Excel add-in you need to hold down the SHIFT key while Excel is starting up. So if you have any Excel windows open you need to close all of those then hold the SHIFT key down while Excel starts up until you see the main Excel window open. If you watch the Excel splash screen carefully you should see a message as it loads the DAX Studio add-in - it is at this point that the add-in checks to see if the SHIFT key is being held down.
 
 ## Log Folder Location
 Logs are stored in the ```%LOCALAPPDATA%\DaxStudio\log``` folder. You can either paste this address into the Windows Explorer address bar or the Help - About window also has a link to this location.

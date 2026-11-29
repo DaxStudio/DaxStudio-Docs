@@ -1,14 +1,14 @@
 ---
-title: Portable Install
+title: Portable Version
 ---
 
 The portable version of DAX Studio is distributed as a single zip file.
 
-To run the portable version, you just need to unzip the zip file into a folder and double-click on the DaxStudio.exe file.
+To run the portable version, unzip the zip file into a folder and double-click on the DAX Studio executable file.
 
-When running the portable version; any settings, logs and query history will be saved in sub-folders under the folder holding DAX Studio so you can copy/paste this folder between machines or store it on a USB drive.
+When running the portable version, any settings, logs, and query history are saved in subfolders under the folder holding DAX Studio, so you can copy or move this folder between machines or store it on a USB drive.
 
-:::warning[When using the portable release DaxStudio.exe saves users settings to the local folder . Therefore the portable version should **never** be copied into the `Program Files` folder.] :::
+:::warning[When using the portable release, DAX Studio saves user settings to the local folder. Therefore, the portable version should **never** be copied into the `Program Files` folder.] :::
 
 :::caution[The Excel add-in is not available when using the portable version as the add-in needs to be installed in order to be registered with Excel.] :::
 

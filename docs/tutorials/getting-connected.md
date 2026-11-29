@@ -3,7 +3,7 @@ title: Getting Connected
 sidebar_position: 1
 ---
 
-There are a number of different connection options in DAX Studio the following guide will run through all the different data sources that you can connect to.
+There are several different connection options in DAX Studio. The following guide describes the data sources that you can connect to.
 
 - [Power Pivot](#connecting-to-power-pivot-in-excel)
 - [Power BI Desktop](#connecting-to-power-bi-desktop) 
@@ -14,22 +14,22 @@ There are a number of different connection options in DAX Studio the following g
 
 ## Connecting to Power Pivot in Excel
 
-This is the only data source which has a requirement on the way in which DAX Studio is launched. In order to be able to connect to a Power Pivot data model in Excel you **must** have the DAX Studio Excel Addin installed and you **must** launch DAX Studio from the Addin ribbon in Excel. 
+This is the only data source that has a requirement on the way in which DAX Studio is launched. To connect to a Power Pivot data model in Excel, you **must** have the DAX Studio Excel add-in installed and you **must** launch DAX Studio from the add-in ribbon in Excel.
 
-When you launch DAX Studio from the Excel addin and the active workbook contains a Power Pivot model you will see the following option enabled and selected by default
+When you launch DAX Studio from the Excel add-in and the active workbook contains a Power Pivot model, you will see the following option enabled and selected by default.
 
 ![](connect-powerpivot.png)
 
-When you launch DAX Studio any other way the Power Pivot option will be disabled
+When you launch DAX Studio any other way, the Power Pivot option is disabled.
 
 
 ## Connecting to Power BI Desktop
 
-There are a couple of different ways of connecting to Power BI Desktop.
+There are two ways to connect to Power BI Desktop:
 
-1. If you have installed DAX Studio with the default **All Users** option, the installer will register DAX Studio with Power BI Desktop as an External Tool and you should see a DAX Studio icon in the External Tools ribbon in Power BI Desktop. If you launch DAX Studio from there it will open with a connection already established to the data model in Power BI Desktop.
+1. If you have installed DAX Studio with the default **All Users** option, the installer registers DAX Studio with Power BI Desktop as an external tool. You should see a DAX Studio icon in the **External tools** tab in the Power BI Desktop ribbon. If you launch DAX Studio from there, it opens with a connection already established to the data model in Power BI Desktop.
 
-2. Or if you launch DAX Studio while Power BI Desktop is running you can see a list of the open pbix files in the PBI / SSDT option and connect to your file that way.
+2. If you launch DAX Studio while Power BI Desktop is running, you can see a list of the open Power BI files in the **Power BI / SSDT Model** option and connect to your file that way.
 
 :::info[You cannot connect to reports using **Live Connections** when using option 2. When you use Option 1 the **External Tools** option knows about the Live Connection and sends through the connection details for the underlying Live Connection.]
 :::
@@ -44,7 +44,7 @@ The SSDT option works if you are using the internal workspace option. In this sc
 
 ## Connecting to Analysis Services
 
-To connect to an Analysis Services instance you just need to enter the instance name in the server option in the connection dialog
+To connect to an Analysis Services instance, enter the instance name in the server option in the connection dialog.
 
 ![](connect-server.png)
 
@@ -52,12 +52,12 @@ To connect to an Analysis Services instance you just need to enter the instance 
 
 ## Connecting to Azure Analysis Services
 
-To connect to Azure Analysis Services you enter the name of your instance in the server option in the connection dialog. This typically is a string starting with `asazure://`
+To connect to Azure Analysis Services, enter the name of your instance in the server option in the connection dialog. This is typically a string starting with `asazure://`.
 
 ![](connect-azureas.png)
 
 ## Connecting to Power BI Premium XMLA Endpoint
 
-To connect to Power BI Premium XMLA endpoints you enter the name of your instance in the server option in the connection dialog. This typically is a string starting with `powerbi://` and you can typically copy this string from the Premium tab in the Workspace settings. Or from the settings in a given dataset.
+To connect to Power BI Premium XMLA endpoints, enter the name of your instance in the server option in the connection dialog. This is typically a string starting with `powerbi://`, which you can usually copy from the Premium tab in the workspace settings or from the settings for a given dataset.
 
 ![](connect-powerbi-xmla.png)

@@ -3,7 +3,7 @@ title: Connection Dialog
 ---
 
 The connection dialog in DAX Studio provides the ability to connect to:
-* Power Pivot _(only available when starting DAX Studio from the Addins ribbon in Excel)_
+* Power Pivot _(only available when starting DAX Studio from the add-ins ribbon in Excel)_
 * Power BI Desktop / SSDT Integrated Workspaces
 * SQL Server Analysis Services servers (running Tabular or Multi-Dimensional)
 * Azure Analysis Services

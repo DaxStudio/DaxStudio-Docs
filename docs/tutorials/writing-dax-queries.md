@@ -3,12 +3,12 @@ title: Writing DAX Queries
 sidebar_position: 2
 ---
 
-DAX Queries have quite a simple structure. Microsoft describes the query syntax in their documentation [here](https://docs.microsoft.com/en-us/dax/dax-queries). But in this guide we are going to take a very practical, example based approach. 
+DAX queries have a simple structure. Microsoft describes the query syntax in [their documentation](https://learn.microsoft.com/en-us/dax/dax-queries). However, this guide takes a practical, example-based approach.
 
 If you want to follow along and try out these queries yourself all you need is:
 * DAX Studio
 * Power BI Desktop
-* the [Adventure Works 2020](https://aka.ms/dax-docs-sample-file) sample file
+* The [Adventure Works 2020](https://aka.ms/dax-docs-sample-file) sample file
 
 The simplest way to get started after installing both DAX Studio and Power BI Desktop is to open the **Adventure Works 2020.pbix** file, then click on External Tools and launch DAX Studio from there. 
 
@@ -56,14 +56,14 @@ CALCULATETABLE ( VALUES ( Customer[City] ), LEFT ( Customer[City], 1 ) = "R" )
 ORDER BY Customer[City]
 ```
 
-> **NOTE:** Some client tools (like Power BI Desktop) will generate an `ORDER BY` clause for you based on the properties set in your data model
+> **Note:** Some client tools, such as Power BI Desktop, will generate an `ORDER BY` clause for you based on the properties set in your data model.
 
 
 ## Adding Calculations
 
-To add a calculation to your query like measures and variables you would use the optional `DEFINE` keyword at the start of your query
+To add calculations, such as measures and variables, to your query, use the optional `DEFINE` keyword at the start of the query.
 
-To define a new measure in your query which sums the value of the existing `Sales[Sales Amount]` column you would write the following:
+To define a new measure in your query that sums the value of the existing `Sales[Sales Amount]` column, use the following:
 
 ```dax
 DEFINE
@@ -94,21 +94,21 @@ ADDCOLUMNS (
 
 ## Returning a single value
 
-Sometimes you may just want to return the result of a measure. But measures return a single scalar value not a table, so if you try to write the following it will produce a syntax error
+Sometimes you may want to return the result of a measure. Measures return a single scalar value, not a table, so the following query produces a syntax error:
 
 ```dax
 EVALUATE
 SUM ( Sales[Sales Amount] )
 ```
 
-We can fix this by using the table constructor syntax and wrapping the measure in curly braces `{ }`
+We can fix this by using the table constructor syntax and wrapping the measure in curly braces `{ }`:
 
 ```dax
 EVALUATE
 { SUM ( Sales[Sales Amount] ) }
 ```
 
-For older versions of the tabular engine which do not support the table constructor syntax we can use the [ROW](https://dax.guide/row) function
+For older versions of the Tabular engine that do not support the table constructor syntax, we can use the [ROW](https://dax.guide/row) function:
 
 ```dax
 EVALUATE
@@ -145,7 +145,7 @@ SUMMARIZECOLUMNS (
 
 ## Multiple Resultsets
 
-DAX queries also allow for the return of multiple recordsets within a given batch
+DAX queries also allow the return of multiple result sets within a given batch.
 
 So you can execute the following: 
 
@@ -197,4 +197,3 @@ FILTER ( 'Product', 'Product'[Color] = @Color )
 When you execute a query with a parameter, DAX Studio will prompt you for the parameter to use
 
 ![](evaluate-parameter.png)
-

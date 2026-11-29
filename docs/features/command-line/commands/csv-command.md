@@ -36,7 +36,7 @@ If you have a DAX query with parameters you can pass these in using the `-m, -pa
 
 In the following example the query has 2 parameters **@myColor** and **@myCategory** which are passed in using 2 `-m` options
 
-eg.
+e.g.
 ```
 dscmd csv c:\temp\myquery.csv -s localhost\tab19 -d "Adventure Works DW"  ^
   -m myColor=Red ^

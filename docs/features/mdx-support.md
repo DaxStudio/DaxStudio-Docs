@@ -11,7 +11,7 @@ The ability to execute MDX is provided by the Microsoft tabular engine. DAX Stud
 MDX queries have the following limitations:
 * the syntax highlighting does not support the MDX language
 * DAX Studio does not provide MDX code completion
-* DAX Studio only shows the raw data, it does not request the additional formatting information that can be set in a multi-dimensoinal model (eg. background color, foreground color, format string, etc)
+* DAX Studio only shows the raw data, it does not request the additional formatting information that can be set in a multi-dimensoinal model (e.g. background color, foreground color, format string, etc)
 
 ## Performance
 

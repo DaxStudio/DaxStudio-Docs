@@ -8,7 +8,7 @@ sidebar_position: 3
 If you want to follow along and try out these queries yourself all you need is:
 * DAX Studio
 * Power BI Desktop
-* the [Adventure Works 2020](https://aka.ms/dax-docs-sample-file) sample file
+* The [Adventure Works 2020](https://aka.ms/dax-docs-sample-file) sample file
 
 The simplest way to get started after installing both DAX Studio and Power BI Desktop is to open the **Adventure Works 2020.pbix** file, then click on External Tools and launch DAX Studio from there. 
 
@@ -17,24 +17,24 @@ The simplest way to get started after installing both DAX Studio and Power BI De
 
 ## About the EvalauteAndLog function
 
-The EvaluateAndLog trace is a great tool for helping debug logic issues with DAX measures since it helps provide insights into the context of your calculations.
+The EvaluateAndLog trace is a great tool for debugging logic issues with DAX measures because it provides insights into the context of your calculations.
 
 :::info[The `EVALUATEANDLOG()` function is only enabled in Power BI Desktop, in order for it to work it sometimes has to disable some internal engine optimizations. DAX Studio is aware of this and will only enable the trace button when you are connected to a model hosted in Power BI Desktop]
 :::
 
-The `EvaluateAndLog()` function takes 3 arguments, the last 2 of which are optional using the following syntax
+The `EVALUATEANDLOG()` function takes three arguments, the last two of which are optional. It uses the following syntax:
 ```
 EVALUATEANDLOG(<Value>, [Label], [MaxRows])
 ```
 
 Where:
-* `<value>` can be any scalar or table expression
-* `[Label]` is a string value which you can use to identify a specific instance of the EvaluateAndLog event, and
-* `[MaxRows]` are the maxium number of rows to return (defaults to 10)
+* `<Value>` can be any scalar or table expression
+* `[<Label>]` is a string value that you can use to identify a specific instance of the EvaluateAndLog event
+* `[<MaxRows>]` is the maximum number of rows to return (defaults to 10)
 
-The full documentation for this function can be found on [Microsoft Learn](https://learn.microsoft.com/en-us/dax/evaluateandlog-function-dax) 
+The full documentation for this function can be found on [Microsoft Learn](https://learn.microsoft.com/en-us/dax/evaluateandlog-function-dax).
 
-:::note[The output from the `EVALUATEANDLOG()` function can potentially get very large so the engine will truncate any results over 1 million characters]
+:::note[The output from the `EVALUATEANDLOG()` function can potentially become very large, so the engine truncates results over 1 million characters.]
 :::
 
 ## Scalar Values
@@ -91,7 +91,7 @@ In the following example the function is outputting all the lines from the **Sal
 
 ```
 DEFINE
-    MEASURE sales[Measure4] =
+    MEASURE Sales[Measure4] =
         COUNTROWS ( EVALUATEANDLOG ( Sales, "Sales Table" ) )
 
 EVALUATE
@@ -100,4 +100,3 @@ SUMMARIZECOLUMNS( 'Product'[color], "Measure4", [Measure4] )
 ```
 
 ![](./eval-and-log-5.png)
-

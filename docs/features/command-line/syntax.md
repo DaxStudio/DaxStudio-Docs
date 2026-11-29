@@ -22,7 +22,7 @@ And if you use the `--database` option you **must** also use the `--server` opti
 ## Values with spaces
 If you need to pass a value with spaces, for example if you have a database called **Adventure Works** you would surround that value with quotes.
 
-eg. `--database "Adventure Works"`
+e.g. `--database "Adventure Works"`
 
 :::info[Using an invalid combination of options should generate a meaningful error message explaining what the problem is]
 :::

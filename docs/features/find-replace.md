@@ -50,8 +50,8 @@ When using the wildcard option there are 2 supported wildcards
 | Example | Description |
 | :--- | :--- |
 | F*R | this matches any text that has an F followed by any number of characters and then an Reg. FILTER, FOR, FEAR  |
-| F?R | this matches any text that has an F followed by a single character and then an R eg. FOR, FAR, FIR |
-| [*] | this matches any text between square brackets eg. [Color], [Total Sales] |
+| F?R | this matches any text that has an F followed by a single character and then an R e.g. FOR, FAR, FIR |
+| [*] | this matches any text between square brackets e.g. [Color], [Total Sales] |
 
 ### Regex
 

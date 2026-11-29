@@ -2,7 +2,7 @@
 title: Excel - Linked Results
 ---
 
-> This output option is only available when DAX Studio is launched from the Excel Addin
+> This output option is only available when DAX Studio is launched from the Excel add-in
 
 When the results are output using the Linked Excel mode a table is created in the active Excel workbook which has the connection to the tabular data source and the DAX query embedded in it. What this means is that users without DAX Studio could refresh the data in this table.
 

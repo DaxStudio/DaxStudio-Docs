@@ -7,7 +7,7 @@ The Setup program accepts optional command line parameters which can be useful f
 | Command | Description
 |---|---|
 | /HELP, /? | Shows this information. |
-| /SP- | Disables the This will install... Do you wish to continue? prompt at the beginning of Setup. |
+| /SP- | Disables the "This will install... Do you wish to continue?" prompt at the beginning of Setup. |
 | /SILENT, /VERYSILENT | Instructs Setup to be silent or very silent. |
 | /SUPPRESSMSGBOXES | Instructs Setup to suppress message boxes. |
 | /LOG | Causes Setup to create a log file in the user's TEMP directory. |
