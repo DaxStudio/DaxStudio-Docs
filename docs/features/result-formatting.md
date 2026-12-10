@@ -9,7 +9,7 @@ DAX Studio uses the following logic when trying to format a column in the result
 1. Then if Automatic Formatting is enabled in the options the formatting depends on the data type of the result column:
     1. If it's a floating point column with either "%" or "pcnt" in the column name then `"#,##0.00"` format string is applied
     1. If it is an integer column the `"#,0"` format string is applied
-    1. If it is a datetime column with the words "time" or "hour" the system default datetime format is used otherwise the `"yyyy-MM-dd"` format string is applied (this format can be changed in the Options)
+    1. If it is a datetime column with the words "time" or "hour" the system default datetime format is used otherwise the `"yyyy-MM-dd"` format string is applied (this format can be changed in the Options; see [Custom Date Formats](./custom-date-formats.md) for specifiers and examples)
 1. Otherwise the local system's default formats are applied.
 
 In the following Example the column names match the columns in the model and the following format strings which are defined in the data model are applied

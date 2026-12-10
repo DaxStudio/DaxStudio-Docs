@@ -184,7 +184,7 @@ These settings change settings for the Results window
 | **Setting** | **Description** | **Default** |
 | --- | --- | --- |
 | Automatic Format Results | This setting controls whether the results pane attempts to automatically format numbers and percentages | false |
-| Default Date Automatic Format | Controls the default date format when **Automatic Format Results** is enabled | yyyy-MM-dd |
+| Default Date Automatic Format | Controls the default date format when **Automatic Format Results** is enabled. See [Custom Date Formats](../custom-date-formats.md) for specifiers and examples | yyyy-MM-dd |
 | Font Family | This sets the font for the results pane | Segoe UI |
 | Font Size | This is the default size for the results font | 11pt |
 | Scale Font with Editor | When this option is selected increasing the zoom factor on the editor will also increase the zoom for the results pane | true |
